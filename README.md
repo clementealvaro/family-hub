@@ -32,7 +32,8 @@ so you can try the dashboard, the profile editor and both languages before any a
    (or `supabase db push` with the Supabase CLI).
 3. Authentication → URL configuration: set the site URL to your deployed address and add
    `https://<your-domain>/auth/callback` and `http://localhost:3000/auth/callback` as redirect URLs.
-4. Copy the project URL and anon key into `.env.local` (and into Vercel, below).
+4. Copy the project URL (`https://<project-id>.supabase.co`) and the **Publishable key** from Settings → API Keys
+   (the legacy anon key also works) into `.env.local` and into Vercel. Never use the secret key here.
 
 The first adult signs in, creates the household and gets an invite code on their profile page.
 The second adult signs in and joins with that code.
