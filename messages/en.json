@@ -1,0 +1,82 @@
+{
+  "App": {
+    "name": "Family Hub",
+    "tagline": "Chores, lists, plans and notes for the whole house"
+  },
+  "Nav": {
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "signIn": "Sign in",
+    "signOut": "Sign out"
+  },
+  "Dashboard": {
+    "greeting": "Hello, {name}",
+    "today": "Today",
+    "agenda": "Agenda",
+    "chores": "Chores",
+    "shopping": "Shopping list",
+    "notes": "Notes",
+    "family": "Family",
+    "comingSoon": "Arrives in phase 1",
+    "demoMode": "Demo mode: data stays on this device until Supabase is connected.",
+    "itemCount": "{count, plural, =0 {No items} one {# item} other {# items}}",
+    "greetingAnonymous": "Hello"
+  },
+  "Weather": {
+    "title": "Weather",
+    "unavailable": "Weather is unavailable right now.",
+    "feelsLike": "Feels like {temp}°",
+    "wind": "Wind {speed} km/h",
+    "attribution": "Weather data by Open-Meteo.com",
+    "code": {
+      "clear": "Clear",
+      "partlyCloudy": "Partly cloudy",
+      "cloudy": "Cloudy",
+      "fog": "Fog",
+      "drizzle": "Drizzle",
+      "rain": "Rain",
+      "snow": "Snow",
+      "showers": "Showers",
+      "thunder": "Thunderstorm"
+    }
+  },
+  "Profile": {
+    "title": "Your profile",
+    "subtitle": "This is how you appear on the wall and on every phone.",
+    "displayName": "Display name",
+    "displayNamePlaceholder": "e.g. Alex",
+    "avatar": "Avatar",
+    "color": "Your colour",
+    "language": "Language",
+    "theme": "Theme",
+    "themeSystem": "Match device",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "preview": "Preview",
+    "save": "Save profile",
+    "saving": "Saving…",
+    "saved": "Profile saved.",
+    "error": "Could not save. Please try again."
+  },
+  "Login": {
+    "title": "Sign in",
+    "subtitle": "We will email you a magic link. No password needed.",
+    "email": "Email",
+    "send": "Send magic link",
+    "sent": "Check your inbox for the sign-in link.",
+    "error": "Could not send the link. Check the address and try again.",
+    "notConfigured": "Sign-in is off until Supabase is connected. You can still try the app in demo mode."
+  },
+  "Setup": {
+    "title": "Set up your household",
+    "createTitle": "Start a new household",
+    "householdName": "Household name",
+    "yourName": "Your name",
+    "create": "Create household",
+    "joinTitle": "Join with an invite code",
+    "inviteCode": "Invite code",
+    "join": "Join household",
+    "error": "That did not work. Check the details and try again.",
+    "inviteHint": "Share this code with the other adult so they can join: {code}"
+  }
+}
