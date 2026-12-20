@@ -3,7 +3,7 @@
 import { headers } from "next/headers";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
-export type LoginState = { status: "idle" | "sent" | "error" };
+export type LoginState = { status: "idle" | "sent" | "error"; code?: string };
 
 export async function sendMagicLink(_prev: LoginState, formData: FormData): Promise<LoginState> {
   const email = String(formData.get("email") ?? "").trim();
@@ -16,5 +16,10 @@ export async function sendMagicLink(_prev: LoginState, formData: FormData): Prom
     email,
     options: { emailRedirectTo: `${origin}/auth/callback` },
   });
-  return { status: error ? "error" : "sent" };
+  if (error) {
+    // Visible in the Vercel function logs; the code is also shown to help diagnose setup problems.
+    console.error("signInWithOtp failed", { status: error.status, code: error.code, message: error.message });
+    return { status: "error", code: error.code ?? String(error.status ?? "unknown") };
+  }
+  return { status: "sent" };
 }

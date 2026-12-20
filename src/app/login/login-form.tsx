@@ -29,7 +29,12 @@ export function LoginForm() {
       >
         {t("send")}
       </button>
-      {state.status === "error" ? <p className="text-sm text-red-600">{t("error")}</p> : null}
+      {state.status === "error" ? (
+        <p className="text-sm text-red-600">
+          {t("error")}
+          {state.code ? <code className="ml-2 text-xs opacity-80">({state.code})</code> : null}
+        </p>
+      ) : null}
     </form>
   );
 }
